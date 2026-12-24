@@ -16,7 +16,7 @@ interface MarqueeImage {
 const MARQUEE_IMAGES: MarqueeImage[] = [
   { src: pragyaImg, alt: 'Pragya AI' },
   { src: pranrakshakImg, alt: 'PranRakshak AI' },
-  { src: togetherImg, alt: 'Together Intelligence Toolkit' },
+  { src: togetherImg, alt: 'VC Intelligence Toolkit' },
   { src: ragifyImg, alt: 'RAGify' },
   { src: quoraImg, alt: 'Quora Question Pair Semantic Similarity' },
   { src: customerChurnImg, alt: 'Customer Churn ANN Classifier' },
