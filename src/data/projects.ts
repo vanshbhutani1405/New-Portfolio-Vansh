@@ -7,6 +7,7 @@ import customerChurnImg from '../assets/projects/customer-churn.png'
 import studentPerformanceImg from '../assets/projects/student-performance.png'
 import farmcultureImg from '../assets/projects/farmculture.png'
 import pragyaImg from '../assets/projects/pragya.png'
+import parakhImg from '../assets/projects/parakh.png'
 
 export interface Project {
   number: string
@@ -15,6 +16,7 @@ export interface Project {
   description: string
   tech: string[]
   live?: string
+  demoVideo?: string
   github: string
   image: string
 }
@@ -22,22 +24,23 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     number: '01',
-    category: 'Voice AI · Agentic AI',
-    name: 'ServiceFlow',
+    category: 'AI-Powered Technical Interviewer',
+    name: 'Parakh AI',
     description:
-      'Real-time voice AI agent for service businesses built with LiveKit Agents and Supabase. Handles appointment booking, rescheduling, returning customers, interruptions, and emergency escalation through natural voice conversations, with a focus on low-latency interactions.',
+      'An AI-powered voice interviewing platform that automates initial technical screening through real-time conversations. It generates structured interview plans, conducts adaptive voice interviews, and produces evidence-backed evaluation reports with candidate quotes, scoring, and recruiter-controlled decisions.',
     tech: [
-      'Python',
-      'LiveKit',
-      'Voice AI',
-      'LLMs',
-      'Supabase',
+      'Next.js 15',
+      'React 19',
+      'TypeScript',
+      'FastAPI',
+      'LiveKit Agents',
       'PostgreSQL',
-      'Agentic AI'
+      'Groq'
     ],
-    live: 'https://youtu.be/2RT9L7zd2Nw?si=oYlvkAq7FhW2eOKB',
-    github: 'https://github.com/vanshbhutani1405/ServiceFlow',
-    image: serviceFlowImg,
+    live: 'https://parakh-ai-three.vercel.app/',
+    demoVideo: 'https://youtu.be/-j2jxSCLBa4',
+    github: 'https://github.com/vanshbhutani1405/Parakh-AI',
+    image: parakhImg,
   },
   {
     number: '02',
@@ -82,7 +85,7 @@ export const PROJECTS: Project[] = [
   {
     number: '04',
     category: 'Multi-Agent Systems',
-    name: 'Together Intelligence Toolkit',
+    name: 'VC Intelligence Toolkit',
     description:
       'Multi-agent venture intelligence platform built for Together Fund to discover startups, evaluate AI companies, and recommend founder pathways -- with Corridor Atlas, AI MoatLens, and SwarmSpace Navigator modules.',
     tech: [
@@ -100,6 +103,25 @@ export const PROJECTS: Project[] = [
   },
   {
     number: '05',
+    category: 'Voice AI · Agentic AI',
+    name: 'ServiceFlow',
+    description:
+      'Real-time voice AI agent for service businesses built with LiveKit Agents and Supabase. Handles appointment booking, rescheduling, returning customers, interruptions, and emergency escalation through natural voice conversations, with a focus on low-latency interactions.',
+    tech: [
+      'Python',
+      'LiveKit',
+      'Voice AI',
+      'LLMs',
+      'Supabase',
+      'PostgreSQL',
+      'Agentic AI'
+    ],
+    live: 'https://youtu.be/2RT9L7zd2Nw?si=oYlvkAq7FhW2eOKB',
+    github: 'https://github.com/vanshbhutani1405/ServiceFlow',
+    image: serviceFlowImg,
+  },
+  {
+    number: '06',
     category: 'Generative AI · RAG',
     name: 'RAGify',
     description:
@@ -110,7 +132,7 @@ export const PROJECTS: Project[] = [
     image: ragifyImg,
   },
   {
-    number: '06',
+    number: '07',
     category: 'NLP',
     name: 'Quora Question Pair Semantic Similarity',
     description:
@@ -121,7 +143,7 @@ export const PROJECTS: Project[] = [
     image: quoraImg,
   },
   {
-    number: '07',
+    number: '08',
     category: 'Deep Learning',
     name: 'Customer Churn ANN Classifier',
     description:
@@ -132,7 +154,7 @@ export const PROJECTS: Project[] = [
     image: customerChurnImg,
   },
   {
-    number: '08',
+    number: '09',
     category: 'Machine Learning',
     name: 'Student Performance Prediction',
     description:
@@ -143,7 +165,7 @@ export const PROJECTS: Project[] = [
     image: studentPerformanceImg,
   },
   {
-    number: '09',
+    number: '10',
     category: 'AgriTech · ML',
     name: 'FarmCulture',
     description:

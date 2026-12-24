@@ -29,7 +29,7 @@ const COMMANDS: Command[] = [
   {
     cmd: 'latest_projects',
     lines: [
-      '✓ Together Intelligence Toolkit',
+      '✓ VC Intelligence Toolkit',
       '✓ RAGify',
       '✓ PranRakshak AI',
       '✓ AI Portfolio Assistant',

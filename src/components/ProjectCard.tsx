@@ -36,6 +36,9 @@ export default function ProjectCard({ project, motionStyle, className }: Project
         </div>
         <div className="flex flex-wrap gap-3">
           {project.live && <LiveProjectButton href={project.live} />}
+          {project.demoVideo && (
+            <LiveProjectButton href={project.demoVideo} label="Demo Video" />
+          )}
           <LiveProjectButton href={project.github} label="GitHub" />
         </div>
       </div>
